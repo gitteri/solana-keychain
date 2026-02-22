@@ -6,6 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `solana-keychain` is a Rust library providing a unified interface for signing Solana transactions across multiple backend implementations. The architecture centers around a single `SolanaSigner` trait that abstracts over seven different signing backends: Memory (local keypairs), Vault (HashiCorp), Privy, Turnkey, AWS KMS, Fireblocks, and GCP KMS.
 
+## Claude Code Skills
+
+Project-level slash commands are available in `.claude/commands/`:
+
+- `/wallet-provider` — Step-by-step guide for integrating any supported signing backend (Memory, Vault, Privy, Turnkey, AWS KMS, Fireblocks, GCP KMS) into a Rust or TypeScript app
+
 ## Common Commands
 
 ### Build and Test
