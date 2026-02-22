@@ -15,8 +15,10 @@
 .DS_Store
 Thumbs.db
 
-# AI
-.claude/
+# AI - ignore local Claude settings but track shared skills/commands
+.claude/*
+!.claude/commands/
+!.claude/commands/**
 
 .env
 test-ledger/
